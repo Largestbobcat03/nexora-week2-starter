@@ -172,6 +172,7 @@ app.get("/", (req, res) => {
             <li>Strategic optimization</li>
             <li>Cross-functional synergy</li>
         </ul>
+        <a href="/about">About page</a>
     `);
 
 });

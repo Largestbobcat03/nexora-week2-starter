@@ -134,7 +134,7 @@ function requestLogger(req, res, next) {
 
 function managementAnnouncement(req, res, next) {
     res.locals.announcement =
-        "Blaine: Yesterday was so good that today we're ahead of it";
+        "Through strategically optimized digital accessibility, Nexora has successfully reduced the physical proximity requirements of global innovation.";
 
     next();
 }
